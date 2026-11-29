@@ -1,0 +1,7 @@
+continuity_check,system_or_counterparty,organization_reference,credential_or_role,previous_key_state,current_key_state,revocation_or_recovery_evidence,verifier_result,gap_owner,next_action
+entity_anchor,,,,,,,,,
+issuer_chain,,,,,,,,,
+role_authority,,,,,,,,,
+current_signer,,,,,,,,,
+rotation_recovery,,,,,,,,,
+revocation_status,,,,,,,,,
