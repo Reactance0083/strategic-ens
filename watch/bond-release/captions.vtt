@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.565
+The loan is paid. Can the borrower use the bond again?
+
+00:00:03.565 --> 00:00:05.784
+Let's look at the two desks involved.
+
+00:00:05.784 --> 00:00:08.471
+At the lending desk, the cash has arrived.
+
+00:00:08.471 --> 00:00:10.441
+The loan balance reads zero.
+
+00:00:10.441 --> 00:00:14.311
+At the custody desk, the same bond is still marked as pledged.
+
+00:00:14.311 --> 00:00:16.103
+Who can confirm the release?
+
+00:00:16.103 --> 00:00:22.480
+In this example, one shared name points both desks to the bond reference and the custodian's contact.
+
+00:00:22.480 --> 00:00:25.317
+The desks can check they're looking at the same bond.
+
+00:00:25.317 --> 00:00:28.483
+The custodian confirms the release for that bond.
+
+00:00:28.483 --> 00:00:31.218
+Now the two desks can reconcile their records.
+
+00:00:31.218 --> 00:00:35.096
+Which record would your team need before using that bond again?
+
+00:00:35.096 --> 00:00:38.631
+Try the free collateral worksheet from Asset Records.
