@@ -1,0 +1,29 @@
+# Strategic ENS
+
+> Independent educational guides and worksheets for teams evaluating product data, asset records, organizational identity and AI agent authority. ORA Solutions has a commercial interest in the nine ENS names below.
+
+The names describe possible uses. They confer no legal rights, authority or regulatory approval by themselves. This portfolio has no official affiliation with ENS or regulators.
+
+## Guides and worksheets
+
+- [Portfolio and use cases](https://reactance0083.github.io/strategic-ens/)
+- [Licensing process and questions](https://reactance0083.github.io/strategic-ens/licensing/)
+- [Guide library](https://reactance0083.github.io/strategic-ens/learn/)
+- [What must an AI agent be allowed to do?](https://reactance0083.github.io/strategic-ens/learn/agent-authority/)
+- [What evidence follows a tokenized asset?](https://reactance0083.github.io/strategic-ens/learn/token-portability/)
+- [How can a team check the release of collateral?](https://reactance0083.github.io/strategic-ens/learn/collateral-lifecycle/)
+- [How does a business verify an agent acting for another organization?](https://reactance0083.github.io/strategic-ens/learn/cross-domain-agent-authorization/)
+- [How can a business establish continuity after a key or provider change?](https://reactance0083.github.io/strategic-ens/learn/organizational-identity-continuity/)
+- [Bond collateral release film and worksheet](https://reactance0083.github.io/strategic-ens/watch/bond-release/)
+
+## Independent educational sites
+
+- [productpassport.eth](https://productpassport-eth.netlify.app/): Product identity and product passport data
+- [dppregistry.eth](https://dppregistry-eth.netlify.app/): Registry references and product record discovery
+- [assetpassport.eth](https://assetpassport-eth.netlify.app/): Asset provenance and ownership handoffs
+- [assetrecords.eth](https://assetrecords-eth.netlify.app/): Maintenance records and collateral evidence
+- [agentpermissions.eth](https://agentpermissions-eth.netlify.app/): Delegated authority and limits on agent actions
+- [intentservices.eth](https://intentservices-eth.netlify.app/): Requests and intent in machine commerce
+- [identitymesh.eth](https://identitymesh-eth.netlify.app/): Organizational and agent identifiers
+- [recognizedentities.eth](https://recognizedentities-eth.netlify.app/): Recognizing organizations across systems
+- [trustfabric.eth](https://trustfabric-eth.netlify.app/): Trust policies and evidence sources
